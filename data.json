@@ -1,0 +1,484 @@
+[
+  {
+    "Order": 1,
+    "tierOne": "My name is Urtė and I hate writing, and maybe it's a curse, but words haunt me while I walk the streets",
+    "tierTwo": "---",
+    "tierThree": "---",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 2,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "---",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 3,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "the usual marketing copywriting, including",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 4,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "press releases,",
+    "tierFour": "which were mostly about new products or new collaborations: \n\n<a href=\"https://www.deltaquad.com/newsroom/article/Record-1200-ha-of-colorized-LiDAR-coverage/\" target=\"_blank\">Record 1200 ha of colorized LiDAR coverage: YellowScan and DeltaQuad join forces again</a>\n\nLiDAR developer and manufacturer YellowScan and drone manufacturer DeltaQuad are joining forces once again. The outcome – more quality 3D mapping data than ever. The YellowScan Surveyor Ultra LiDAR system with an embedded camera is now integrated into DeltaQuad Evo, bringing 1200 ha of dense point clouds...\n\n\n<a href=\"https://www.deltaquad.com/newsroom/press-releases/DeltaQuad-moves-to-new-facilities-to-keep-up-with-growing-market-demands\" target=\"_blank\">DeltaQuad moves to new facilities to keep up with growing market demands</a>\n\nThe DeltaQuad offices are moving to a new facility in Duivendrecht, a suburb of Amsterdam. This move is part of the company’s growth plan and will allow it to increase the production capacity, particularly for the new DeltaQuad Evo models. The new facilities will help augment manufacturing...",
+    "media": []
+  },
+  {
+    "Order": 5,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "website copy,",
+    "tierFour": "which, in the constant flux of things (and rewritings and me not keeping copies of my work), has been lost.",
+    "media": []
+  },
+  {
+    "Order": 6,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "social media posts,",
+    "tierFour": "which you may find on <a data-slideframe=\"false\" href=\"https://www.linkedin.com/company/deltaquad/\" target=\"_blank\" >this profile</a> if you look at the period from July 2022 to January 2024.",
+    "media": []
+  },
+  {
+    "Order": 7,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "articles,",
+    "tierFour": "including, but not limited to:\n\n<a href=\"https://www.deltaquad.com/beyond-cargo-4-exciting-uses-of-delivery-drones/\">Beyond cargo: 4 exciting uses of delivery drones</a>\n\nIf you’ve ever read about drones in the cargo industry, you know that delivering goods by air is no longer a futuristic dream. But did you know that delivery drones can do much more than bring a package to your door? Fixed-wing...\n\n\n<a href=\"https://www.deltaquad.com/rising-to-the-challenge-navigating-public-safety-with-drones/\">Rising to the challenge: navigating public safety with drones</a>\n\nFrom natural disasters to terrorism and forest fires, emergencies pose risks not only to the general public but also to the first responders on the front lines. In recent years, emergency workers have noticed that their roles are becoming even more demanding...\n\n\n<a href=\"https://www.deltaquad.com/mapping-drones-5-solutions-to-common-business-problems/\">Mapping drones: 5 solutions to common business problems</a>\n\nUnmanned Aerial Vehicles (UAVs) are changing the old ways of mapping by providing an efficient and accurate alternative to traditional tools. Their sphere of influence goes beyond map-making questions into real-life problem-solving. Mapping is key...\n\n\n<a href=\"https://www.deltaquad.com/bridging-the-gap-convincing-decision-makers-to-invest-in-the-right-tools-for-the-job/\">Bridging the gap: convincing decision-makers to invest in the right tools for the job</a>\n\nWe understand the struggle. You’re out there, seeing firsthand the challenges and bottlenecks that could be solved with the right tools and technology. Yet, you often find yourself stuck in a maze of budget constraints, skeptical decision-makers...",
+    "media": []
+  },
+  {
+    "Order": 8,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote about drones, like",
+    "tierThree": "email marketing copy",
+    "tierFour": "that talks about the <a href=\"https://mailchi.mp/verticaltechnologies/a-look-inside-the-deltaquad-life-17056888\" target=\"_blank\">urgency to act against wildfires</a>, acts as an <a href=\"https://mailchi.mp/verticaltechnologies/a-look-inside-the-deltaquad-life-17408488\" target=\"_blank\">invitation to events</a>, and presents <a href=\"https://mailchi.mp/verticaltechnologies/a-look-inside-the-deltaquad-life-17403048\" target=\"_blank\">general company news</a>.",
+    "media": []
+  },
+  {
+    "Order": 9,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "VTOL UAVs,",
+    "tierThree": "or all drones in fact, not just the ones with confusing acronyms, are not allowed to fly over the <a href=\"https://map.godrone.nl/#loc=52.3696827,4.9011835,12.489014892578115\" target=\"_blank\">majority of the city.</a>",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 10,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I created poetry,",
+    "tierThree": "which is to say, I compiled street names and names of beloved ones, making maps horizontally and vertically. (To not get lost, to not lose.) It led to",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 11,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I created poetry,",
+    "tierThree": "a collection of poems called <i>Yearbook</i>,",
+    "tierFour": "She Who Lives on the Fifth Floor\n\nat times of day when the sun loses its potency\nmosquitos come in flocks\nlike poplar fluff\nand occupy the city\nto mock the pale sides of your arms\n\nshe opens eyes\nthe day has passed it’s safe to rise\n\nat times of day when nine-to-fivers sit in traffic jams\nthe city beats and pulses turning on its lights\nasphalt concrete returns the heat it gathered during day\n\nshe opens curtains\nthe day has passed retrieving brightness’ burden\n\nat times of day when breakfast\nmeans a can of beer\nshe sits in silence\noverlooking evening semblance\nthe faces of the tired people hopeful people hopeless people\nand those that almost disagree\nto be so easily misjudged\n\nshe bends a finger for a man who back in time\nwould have completely broken her obsessive heart\nfor every black stray cat she would have bent to pet\nfor all the kids in strollers pushchairs buggies\nby whom she would have wished to be called ‘ma’\n\nat times of day when all her fingers are in fists\nthe dawn is heralded by garbage trucks\nand though the fists have power somewhere deep within\nto fight the morning light\n(to threaten in at least)\nshe nonetheless retreats inside\nshe closes curtains\ncloses eyes\nher hands twitch slightly just before\na dreamless dream takes on\n\n***\nVincent, a Taxi Driver\n\nno one could guess his age\nimagine youth in old man’s face\nwith dripping eyes and eyelids\ninterfering with his glance\n“I read the stars”\nhe says believing\nhis sun in leo has engraved\nthe maple husk that grows in shade\nwith signs unknown to human race\nof how the sky has predetermined fate\n\nrefuse your doubts\nhis mimics ask to be heard out\ndespite the fact that reading stars\nis such an egoistic conversation start\nthe way he tries to barge into the sky\nimposing shapes of animals\nthat crawl through ages in a circle\n\naround the axis of one’s self\nis action done not only by some little men\nyou do that every morning time and time again\n\nredialling the focus to the face in front\nyou see internal cosmos bursting out\nfor long it navigated esoteric roads\nand helped his passengers with horoscopes\n“so what’s your sign?”\nhe asks though knows the answer\nand counts to twelve in baritone\nthe seconds one still has\nbefore the night comes and whelms bones\nin raging storms of the unknown\n\n***\nNow a Woman\n\nher glowering morning face in mirror\nsurface touches traits unseen\neach night the old face looses\nfights against deteriorating\ncells never protected from uv or\ndust that rises during draught\nand settles like it must\nin entropy she put her trust\nto make each speck find place\nto make a trust fall\ncatch herself\nthinking about the dreams of\nparticles of past\n(meaning two people\ntogether in attraction\ntaking leaps of faith)\nthat drowned in\nshifting floodgates and communicating\nvessels\nfailing to settle tears at constant levels\nwhile testing how much time has passed\nsince rain was mystic\neyes were trusting\nthe laws turn tables and \none human hand won’t stop\nthe fall of gravity or \neven her own loss\n\n***\nAn Anonym\n\ntruth be told no words are left\nhis mouth feels odd\nvolition’s gone\nhis eyes glare up again\nforetelling rain\nthe sly smile of full moon looks feigned\n\nthe sound of ice in swirling glass\nagainst the voices of old friends\nevokes in him a sense of cold\nhe doesn’t know how many drinks\nor years\nit’s been\neach day is same\ncontemptuously people look at him\nand say\n“you’ve changed”\n\nanother night when he disclaims\nhe’s fallen down the drain\ntogether with the deluge\nforgetting things he swore to cherish\nrepeating “three strikes\nand I’m out”\nalthough new moon has witnessed\nthe time that what was supposed to be the last\n\nthe only words he now remembers from the Bible\n(he read the shortened version as a kid)\nare guiding him\nwhile raindrops blur his vision\nhe begs for mercy from his father\nson and holy\nspirit\n\n***\nAn Insomniac\n\ninsomnia her dearest friend\nmakes turning of the same old tape\na gruesome tale\n\na reminiscence \nof a journey way down south\ncomes up in mind\n\n&nbsp;&nbsp;&nbsp;&nbsp;all matter was to freeze in time\n&nbsp;&nbsp;&nbsp;&nbsp;and capture all the broad-leaved trees\n&nbsp;&nbsp;&nbsp;&nbsp;in zenith\n&nbsp;&nbsp;&nbsp;&nbsp;the sun has stopped\n&nbsp;&nbsp;&nbsp;&nbsp;Apollo looked at her from the above\n&nbsp;&nbsp;&nbsp;&nbsp;in love\n\n&nbsp;&nbsp;&nbsp;&nbsp;all life was still only one thing remained\n&nbsp;&nbsp;&nbsp;&nbsp;her unexpected steps\n&nbsp;&nbsp;&nbsp;&nbsp;that moved like pebbles thrown aslant\n&nbsp;&nbsp;&nbsp;&nbsp;to beat the water surface\n\n&nbsp;&nbsp;&nbsp;&nbsp;she walked as if she owned her freedom\n&nbsp;&nbsp;&nbsp;&nbsp;and as Apollo kissed her feet\n&nbsp;&nbsp;&nbsp;&nbsp;they synchronised\n&nbsp;&nbsp;&nbsp;&nbsp;into one rhythmic breathing\n\nthe voice of memories appears in songs\nin lullabies\nfor what’s been lost\n\n***\nStanislav, Age 23\n\na birthmark by his eye\nmore truthful than one’s eyes could ever be\nis turned towards the east\nsunken in colour of the wheat\nlaid out by gusts of wind\n\nin motherland\na man must stand as stone\nthat’s what his father told\nto always roll uphill\nto hold your shoulders up\n\nin nausea of stepping on his own\nhe now stands as a wooden cross\nalone at luring crossroads\nwhere only vagrants come to pray\nto gods of early days\n\nfor once he’s free to go\nto not turn back and leave behind\nsunflowers by the barn\n(they sprouted unexpectedly\npretending to be blooms of fern)\n\nhe smiles at childish dreams\nholds back the tears\nthe past and future have dissolved\ninto the daily crumbs of bread\n\nhe ploughs the distant lands ahead\n\n***\nA Girl Lost in Time (29 19 2020)\n\nin loving memory of rustling cities\nand their pigeons\nshe draws an image\nwith her dirty fingers\n\nof how she misses kissing cheeks\nfor one goodbye like twenty times\nor picking up the dimes she’d find for luck\nbut only when they are heads up\n\nof how she used to try to tame the pigeons\nwith fervour flapping wings\ncollecting karmic seeds for their religions\nnot caring about who she was\n\nof how her father left before\nhe found a moment to explain\nthe heads of hogs\nthat hung in all the taverns by the doors\n\nof how her memory is so unkempt\n(she says that pigeons made the mess)\npresenting patches of past lives\nshe might have only dreamt\n\nof how eternal lines of time cascade\nand days just drip from fingers on an empty page\nperhaps because the frozen image of the self\nis made from dust with no god’s help\n",
+    "media": []
+  },
+  {
+    "Order": 12,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I created poetry,",
+    "tierThree": "pieces like “a sailor who believed in no god”,",
+    "tierFour": "at last the sea disarms to give \nor take back what is hers \n\nwhile back in time the shore was there to keep \nthe sailor safe from sound \nof crashing waves that he will later claim \nhis own short legs would jump \nwhen getting close \nbut never going in too deep for safety \nholding mother’s hand \nby wrist and waving it exemplary \nlike teaching baby to ‘bye bye’ \nin voice a pitch too high to mark \nwith an assertive shade of blue \nthe ending of the day for those \nwho haven’t seen horizon past the noon \n\nwhile now he took the loops and holes of rod \nand dipped inside and splashed till soaking \nwet hands started slipping out his scales \nweighting oblivion or oracle to trust \nboth warning him against voyage \ntoo late as voices reached him taking off \nto what he knew only from tales \nthat wiggled not like omen but the truth \nof how the gospels’ sound stripped down \nto red horizons that evaporate all past \nengraving salt into the fins as maps\nfor reading of his always changing paths\n\nthe sailor can’t be caught on the radar\nhis mother wails and prays him back",
+    "media": []
+  },
+  {
+    "Order": 13,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I created poetry,",
+    "tierThree": "“me who believed in no birds”",
+    "tierFour": "1.\namorphous truths are hardly seen\nespecially when running down the cheek\nlike sap from birches oddly luscious\nout of the season attracting multitudes of bees\nwhose humming never came and never\nstopped in fifty years to be\nso I could show it to my grandkids\nto blow kisses on their swollen\ntoes need to be cooled down and once again\nwarmed up for as long as it hurts\nto not see through the splashing sap\nhow bees are not afraid to die\nfor what they know stinging is worth\n\n2.\nincredulous I choose to sink\nin honey hoping weight will show\nwhat crown is gold and what is fraud\nbut neck can’t hold for what it’s worth\nmy head folds down upon the draining sink\nfrom which the echoes offer me\na drink the mirror image holds so tight\nwith eyes she’s scratching my old\ninsect bites from humid tropic showers\nwhere queens of bees are ruling worlds\nbut my own steaming flesh there fails to feel\nembalming within fingertips\nthat grip old bricks and swiftly mount\nmirages of great pyramids will need\nsome sand and reminiscences to see\nfrom up the top so far as seas\nwhere are no birds that’d care for what is sweet\nthe phantoms gliding never in my reach",
+    "media": []
+  },
+  {
+    "Order": 14,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I wrote emails and love letters and",
+    "tierThree": "---",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 15,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I graduated with a thesis,",
+    "tierThree": "influenced by the intersection of pure love and pain. I put it all under the title",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 16,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "I graduated with a thesis,",
+    "tierThree": "“Anticipatory Grief in Light of Søren Kierkegaard and Simone Weil: Making Sense of the Task of Loving the Dying”",
+    "tierFour": "The paper aims to explore the notion of anticipatory grief - a form of emotional trajectory connecting a griever and a dying person - in relation to Søren Aabye Kierkegaard and Simone Weil. The main goal is to see how the philosophers can shed light on the relevance and limits of anticipatory grief. By conducting a literature review, the paper argues that Kierkegaard and Weil can mutually illuminate anticipatory grief as a moral attitude that is born out of love and, through attention, gets directed to those who are about to die. Kierkegaard’s thoughts can elucidate the potential of the concept of anticipatory grief to embody the Christian command to love one’s neighbour as oneself. In light of the duty to love, anticipatory grief gets disclosed as a moral relationship with the dying. In the search for the right ways to carry out this relationship, Weil’s concept of attention provides a method of genuine openness, allowing one to become a neighbour of all dying in affliction. The paper concludes that anticipatory grief can be seen as an integral part of an authentic and caring life, significant in disclosing the value of the dying other.\n",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/CvAlZslaTQ4cppEAikQD8g/aNG-r1eHcj-O4XRGVtiQQz-gmbqEgec7RaVZaQAErvA1eZ8QtU6KCneNeiH0vj_VgcK0nLjoLYsE4ddwFrGJ2J9XfS4wQL7rTRzWtKKgOIhmeWx3o2sUK2F76Sv94LAD1hNffHWrsdI-qsQfpCqmInxcdi6b25iFgG6_BxmYeMM/4qzNZmbqS4a3LEqcFYovTIn_wQ1KdGMTaBJGgmn-gmM",
+        "type": "application/pdf"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/UlsvWfvgJl1xqXBGWduvZQ/SqoK26BGzYeDUBkJazYWneRj7FFviA0NWVcXfbvNVLhtye-mqB2AD6_30Cs40FcNkTK-OCa0uIB1WYnxFdiL6Jp5JvhAvRJLqYFXNGP34sJ__sL58km30168WopOBKM-KDPKgCiNtFwhYWVosUoNaLGOE0L6tsFw_-lI-ATpmt-fs5nF6eDBzvjmhdq8pRYn/f68VO-sru0kfDRJQUFxxJ8RE6z-YxUKFDILzhIAf8II",
+        "type": "image/png"
+      }
+    ]
+  },
+  {
+    "Order": 18,
+    "tierOne": "Vilnius,",
+    "tierTwo": "miestas, kuriame niekada negyvenau,",
+    "tierThree": "galvoje susimaišęs su svetimom klišėmis, dienomis kalba pokeriu ir <a href=\"https://www.lrt.lt/mediateka/irasas/2000109706/man-patinka-dziazas-kas-geriausiai-reprezentuoja-lietuviska-dziaza\" data-slideframe=\"false\" target=\"_blank\"> džiazu, </a>",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 20,
+    "tierOne": "Vilnius,",
+    "tierTwo": "miestas, kuriame niekada negyvenau,",
+    "tierThree": "naktį, prabudus, liejasi armonikom ir savadarbiais būgnais,",
+    "tierFour": "<span style=\"color: transparent; visibility: hidden;\" \">Paste this anywhere with pages without text but media.</span>",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/wAokYlVQXgPvVwbppPf00g/75eEFwezOcSxSwPQzC2ibsALuDZs_akEe7F-BJs9b9JkZM8vEGSnLHIfZsX8ZumF03elganPhOC-jXiAVYjbMvnRoodxkel8mPtJCpTDf10qJONN5fNCmzsLsP6nuoGfIRdVsfSQucLDINENmO3CBw/wsGgrlAk4aiy2hhYe9vG9JeaHWgKHlyxZy177LKJRH4",
+        "type": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "Order": 21,
+    "tierOne": "Vilnius,",
+    "tierTwo": "miestas, kuriame niekada negyvenau,",
+    "tierThree": "rodosi keistomis šviesomis.",
+    "tierFour": "Aš irgi svajoju tapti šviesų menininke. Mesti žodžius - negirdimus, neskaitomus - ir visus akinti.",
+    "media": []
+  },
+  {
+    "Order": 22,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu iš gimtojo krašto,",
+    "tierThree": "nors ir nebežinau, kuri paraštė mane iš tiesų užaugino,",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 23,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu iš gimtojo krašto,",
+    "tierThree": "Nevėžio,",
+    "tierFour": "<span style=\"color: transparent; visibility: hidden;\" \">Paste this anywhere with pages without text but media.</span>",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/3Ixec7HI8KH9McwXIzj2wQ/15qxiN5DOsnr42PPHTzIwdLcJtRxh_ALCWrtFcna88gN6dYZy89NQ2O21QTcSyoMUCzMuknjUtyBW5GeZuopv6jbFkJnClhE77OmqO2-vh0E_ZJXGSQIZU5ItUNFePfdZXVSjTb8NDqd-IwxbZEI8eb5P9cHiJIHkG42EkDDj8M/Ok_0ErH_tauvfKaINQr4j1aWgKVGUV_ZIPU0rS0PlLs",
+        "type": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "Order": 24,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu iš gimtojo krašto,",
+    "tierThree": "Vakarų Europos,",
+    "tierFour": "<span style=\"color: transparent; visibility: hidden;\" \">Paste this anywhere with pages without text but media.</span>",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/k8bHyIdEdoBasYCX8btf3w/Y2VIsz2hCJCIZugSlmuZrKIX1qBwcqtYvXrk2_sisf3nILbzODLVAvHalSLrFKe1-M6SnlTkc0y3xo7IE3fqsioZnIUAWnHs4GtEd-fnHkX74y2l_IdjbsbBTRBzRN2pFnsiaxpADFEZv7n7Jku7ios_CJbU5wZB8c018jRvcB8/8_RkBBW7gxnV4_fgne3Wv3aAN4OWhhgyRxS1Qvi74ZI",
+        "type": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "Order": 25,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu iš gimtojo krašto,",
+    "tierThree": "ar lietuvių kalbos pamokų sąsiuvinio.",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 26,
+    "tierOne": "Vilnius,",
+    "tierTwo": "maždaug 113 kilometrų į šiaurės rytus,",
+    "tierThree": "maždaug 6 metai atgal,",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 27,
+    "tierOne": "Vilnius,",
+    "tierTwo": "maždaug 113 kilometrų į šiaurės rytus,",
+    "tierThree": "Raudondvaris. Surištas mano pirmasis zine:",
+    "tierFour": "<span style=\"color: transparent; visibility: hidden;\" \">Paste this anywhere with pages without text but media.</span>",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/6x1xcJG-zuIXQQrSapNTUA/MWTxSH8IOx9h2XzqDKacX2rOh5mTnqWqriwXjHUTB9gkKeUNHn0xwa6E59yFv2u1WVv2A4mqjc_dqZIsm0vfCZgaQPVVLrav6UkmYam4jScgGrhDFxj7sA1ian7B5B4r9ANMbX_b7Mwu4SC31YQn2g/X-dLU5GoC8L-Quzo1QSw5MAYaEdkDGd8ZgstgRzuhNk",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/8_elreoM3QUeSgINEFBMHQ/DYagccHj2ARYFcjH9iZPq-IRazRpyDhO4UlJXQtkTC7C_61NZZt1kSK9ExxIvKpnUsI_lcWPAmhnOq_mI3PaNqKXrut19mUFQkmwPNAMO3itDBhHiQF_2p1i87maTjku6dRx6OtXy3IDGKpxvOEjLw/FxjMTopa5SuXBpthG_Kj7ZCIXDue6qAfRzFj8KtzOQI",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/6PekJnRY3XpW6AL5shb07g/uaxEJrKL-3xcoWBlihdbSB6Fsl2HTuND6mLyEPutDWYtSksO8Wpta7eljt7n4iUZhbDP0tyfy3yCT1bGNiaQw3WZEKXrq5J7tMlfOQkx8ZPuk1KqeiGCQ3vRqJsGl7MYcxOc3j12i2kN8aADHSVwWA/FwCHCZ6vesVpEQPcd3Z1SoE2lCqLbdmVzxeeGDaLxrw",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/uHucfcoGdsa4Fat2EYyHbg/T8CaWKs3CYpnpemZ7oH_QDnorYZ6tWtDYaiiiN78jaqKL2d-ba3MzjzWw9yEl6dE6svJat8Na4S4YmHgK9FcBDu8AewoMo9zCZZEuXf84zQAhw-edh_DxkWIlO4JxVgo1fWF9Xw5VGRRtISZ7aKPUQ/bf1bKFYV_tx6rlCBF-yzB1756H00n1zj0cyd2WCvrMA",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/svEgqMlRyQ_iAVtvzQvYPQ/leWiulQNW-fzb9pZNfiBFCw1uP70s-FWCeopLXB089Lfr9EM_ETLJHiFlDPEuslCZZERGU6kY_I89CdckIf-fkmnAa654G15ypR6navh-UMkiKXlk0vhORYpSl_5cWtrfj1s0WQS8rS2K1zpOiiUnw/aDHnbqAfrrYWbd46LZVQpEiYdoPn6vFMVeU63s1hWlE",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/_UATGDSSkB_Ebdu_zyOqzw/dNyd_ufNxv-u_l3PlwpXZBPgvL8C2qi7hYSJ1D1DIIEThyQcKMf38kUgVcx4KJch-AYdftL7EbTo7h39o8fMqOdK9J-nc_ShaK5VP5zchstXOoQXcKIZbd2EIJgzggMBlmnfAiBuJ-a3JvDAsW5ccg/kIY6rXGH_jmc_dons_5BytP016UFusqCzZzovROtMIA",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/2uE_bOQg1-IIGwrxtKehWw/QkA3lzmlFn8nMj6m6NNeLI4lI7EsXsFMxso4_nk0eSozIB5Ep8ujFaKoDmLyqAP0jA-02SEQqSQF5SELb-8qMysWz8VJ48P1pkwI_5IIDNeVmL0yOYNeLFk_yzbuYH9B25jDrKzsgO_HlaxqHs31bA/_H_A1SXGPO8CQ6gwU5-sz9Fa_32_X7Yy6BW19m6qels",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/DjiGF-2DWziyw76ecQ7Z3w/RrO8Y3oPPEL7m6HaG8USy3BVQ5nvM3GULuNS9xt7oQAgdLl4vA9mbfmkyjSrJvUXE80za_UdpuPjGmvefL78A44-Hu2-vBJt0AwBplPWFvIdfvcJ7ujIq9pqAR5AAPR7anfsIIPhVEE3fmdOh2Mq3Q/uS2KH7fwSfkrKCmS-ziVdAu_r-YcTBUz4m4Zh1uitUk",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/pE4WzyroR5pQHmuoueLkIw/USciEBA6W4CmTuEnCsz4wFh5nVhlHeb-3YwmgF-ornn4lsGEvNLSxZYagsaxsbBfcES_WwKLt18qqzz1mliX4WsCcy5jIiVlRcwofhzEnz_LxTU8cTAGEvKC3OLFKZoKL5QKWIXCCbPnXrskdyMySA/HYoqtnj12gglX94qfCIeNmuKx1WV86x9BJI71TGtYnk",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/aE2Y9S-Zzj5jeMBiKrkd3w/P1JMGEt8CtA0AU0yoLjS_ESATRiDc_dS59JSsVIIpeOn48v_QyB6sggsw48cmqVpFzHk2lZ_S7IgPFFrWSf_4M2BQU-TMOEGTWEOsM3S9a8sK0djnmj9A2sLB53wQh4eFTgGtE4Nz4nMTY_WUvuXNA/rm9cheP9jxXdk82Lzvj0AbrcyjNhI-ZS6I1gWYyYMyI",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/AKUYeU04nDrdL7eCFro89w/LS16RNyDpVFxQxCZ-K3jwDNLPh8xGCufgyWepiwgJQNQWjOxjRdN06qTRBOOSOAPGoErPvs_mzDhYe7sXgQMw3Fc0LvspNm-pFZLEzANbTnYd87u21yBck6ZNkfJp5KKTl5y7BbgMgt1_azPyvhG9A/MvKYU1IsodDDYK1hQPErM86CpyeJKq9zSQJ9gev6ZPA",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/lFB69hBdENI1Vy7GtNh0aw/hVrAZYv5dyWd7xSOHYGJ4SzI0rpINYdsp6Ot2ouhz4jyEhveF7z34bK_QbCJEfSkVPMXYSSMz0MwrDsOHfCEf15jtEkLcJzX4YQtWBuXa_aGA-vc609oAB-XACGs57RLOIA7Ren8zmpJUDiP09UISA/tQaDG1eMdWFPUSbcgmxAtMuL9lLQUnwDfdELfaXZ4_w",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/kA0aFSG26rhQe0PwlOIL8w/n1gVdmnc-0plE10TcL0P0hmWw6PiYISZyJ2_KjlW-WLavNOXjKaHayGglWVyHBbW0Q5PtJBNEZiUyr_Xw3ePIq7CMMCUgpmyFD8Jcoov1inVcv_gpkJVdLGwSenSv95wj1tOO8Ul64NLlPgfNEToVA/24bR1UI-0sLNfjbPKlI7wrE0iKdaaWGMCFEaXgVzkas",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/kljPgVqiSf-2GLfc4tXCtA/eINgR-maJKyFOdGjIZ-la7oTFxiv2E6rR7jZCZb9Q3x0mfGr5DhAD7t208cBplg_ggK7_y9v4YR3CMbmB3S7yJeEXhWf9mgmwgGBaur9qToFdzNm9G_36yy4xFZIAA0ErhmVLPLBFORtWj_MRe1nUw/e8I9ns44n4JGavWsMYu14ne1RCGj1Suh-77gCsPRU7o",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/aFwIKRb_n-Wo7Sdk5mXDCQ/Q-yB-6F-19uTeljLDKZuyyiAtWgPwM3jJtmCkcIbpFCVT5X2vdnBOIUzk9bTGMqB4QK43SUUeS-ZL_rqk5pqI9lL6hXQmxFAKMwg4xagnPBuJLS-ZDw0p1KxndPYZm6wsAFnfh1OlI3NMXy7OFhNKQ/dC2DOQ85sWnU2mH1sHmhObH8d0YK5wxogAQtv6l2nRI",
+        "type": "image/jpeg"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/TWFRcsIbRT0l9__Rd5hZ4A/6jCjpXuzzr1Q3uCIUwdH1r1Gu2H_g_yxwo0Nxd3yHW8gkPQZfN6ntPYoh1Wj1FITJ0zyw-28x46op7FsFgmrV34gPpyBpoe8Qo35yetGDcjpcWNSYHUNfo8tt6c2uAn8cCyH0uwpi_iVpH-hp3MhqQ/tr2X-TidcC6wwp5zrlaEo_aW2QIEpMGJ0wdql6rvYJ4",
+        "type": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "Order": 28,
+    "tierOne": "or cities with foreign names.",
+    "tierTwo": "---",
+    "tierThree": "---",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 29,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Are you at a loss for words?",
+    "tierThree": "Professionally speaking, maybe I can help. ",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 30,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Are you at a loss for words?",
+    "tierThree": "Let me be your copywriter. Or a concept creator. Or whatever fancy title you may give to a person with passion for abstract visions.",
+    "tierFour": "Reach out at <a href=\"mailto:labas@sirmulyte.com\">labas@sirmulyte.com</a>.",
+    "media": []
+  },
+  {
+    "Order": 31,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Like you are haunted?",
+    "tierThree": "I’d love to have a chat.",
+    "tierFour": "Email me at <a href=\"mailto:labas@sirmulyte.com\">labas@sirmulyte.com</a> with things you care about.",
+    "media": []
+  },
+  {
+    "Order": 32,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Like you are haunted?",
+    "tierThree": "I think it's the thing with caring about things. It feels like walking in between all that's bright and the shadow of doubt. Shadows flicker.",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 33,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Like you are haunted?",
+    "tierThree": "Though silence is also an understandable remedy for some.",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 34,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "for a few years, I tried to tame the meanings that flow into the city. In gratitude for what I’ve gained, I offered my own words -",
+    "tierThree": "---",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 36,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "though I didn't even know what that means when I first started.",
+    "tierThree": "---",
+    "media": []
+  },
+  {
+    "Order": 37,
+    "tierOne": "in Amsterdam,",
+    "tierTwo": "but, even after moving on, it's all still on the soles of my feet, so maybe the city doesn't care for your offerings either way.",
+    "tierThree": "---",
+    "media": []
+  },
+  {
+    "Order": 38,
+    "tierOne": "Vilnius,",
+    "tierTwo": "miestas, kuriame niekada negyvenau,",
+    "tierThree": "Mėlynai šviečia kaimynų langai (akivaizdu, sutrikę ir mano, ir jų cirkadiniai ritmai), noriu per juos įlįsti, pamatyti, kaip Vilnių mato jie.",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 39,
+    "tierOne": "Vilnius,",
+    "tierTwo": "nors ir pasvajodavau, kaip dabar svajoju apie Stambulą ar Honkongą;",
+    "tierThree": "---",
+    "media": []
+  },
+  {
+    "Order": 40,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Are you at a loss for words?",
+    "tierThree": "If you mean it more generally, well...",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 42,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu su naujais darbais, ",
+    "tierThree": "visokiais užmojais prisidėti prie projektų juos kurtiant, lipdant pagal bendrą viziją,",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 43,
+    "tierOne": "Vilnius,",
+    "tierTwo": "senais sąsiuviniais, vogtais viešbučių tušinukais ir ilgesiu namams.",
+    "tierThree": "---",
+    "media": []
+  },
+  {
+    "Order": 45,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Or maybe you are free from all the phantoms. Or maybe they still can't be put into words.",
+    "tierThree": "---",
+    "media": []
+  },
+  {
+    "Order": 47,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Like you are haunted?",
+    "tierThree": "And by the way, I think I’m a good listener.",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 48,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Like you are haunted?",
+    "tierThree": "Sometimes talking makes it better.",
+    "tierFour": "Or maybe it's the people you share the thoughts with.",
+    "media": []
+  },
+  {
+    "Order": 49,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu su naujais darbais, ",
+    "tierThree": "kaip tarkim WISL,",
+    "tierFour": "kuriems rašau į <a href=\"https://www.instagram.com/justwisl/\" data-slideframe=\"false\" target=\"_blank\">socialines medijas</a> ir kuriu reklamas.",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/vG3GwvqXpEtonZTs3jEqjA/qQhkC2a9IQ66TODHuq0WcTUvEUvkW9t4BtyUuUR7oQiN_DACcsyOnYWLwSgOJN-fHrtzXYgmt3jmQozoWZV-l0HfQcoC_lVqi9NJF98fIhKj0FSYGgmhdFPbapJmeqjkGPKS6XDOmBgO63C_UmWbfQ/E09ptieaaxTUVkmhajDdykCu6abdNRlFOW_KoUXnLfg",
+        "type": "image/png"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/3uXXV1NqsqCNTVJVe0mhwA/tDAN28G2AVtYSntSbTUWeFOfjSgu4fkmE2-rkUIZrIXXonJNlVaw-LfJ54gyESBsdNak0cC22enuWzQHS1c-I1amIzXl7es9KzI7S57Byl4-qm7EwcHrSaTMgkQzhNoAlAsWe1bDdB_-m33tyOu42g/O6Id40iRvMOd-K55I7h_Y-su4FUFdBSsciBHOA9whdE",
+        "type": "image/png"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/F5jo4SAqL_rXXeRBtBRQJg/lAZj2mBUJfOELKLHclLj8GIdAoVZn8OZ83u9ge-U3ZUJBNw5aDfgvkXTjaPuFkJApHWnVS4nhydso3iQTSJf36C95H3qi5Qc2qdbz2LW-y0VFL5CRQko4DnHRzkX2xgkgZcn68B_aTPhj0B82iwkwA/41k8x6tdewxbl1Duw1TmyPXTC7LXRLKRgQKkABb8wo8",
+        "type": "image/png"
+      },
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/Jo96uPT3OvRJaQIKYepJgg/T-A6nwGD1Cuy_ihZhD1-nphKFiv2GoePeG08BFk7O33xeFy-2qMgh_mrZQemJGtTiXhnmzZPBjMwkIyhfNLrlKkJrNIgYpmP3GasdbaMviNK6NZgwhsv6LQih0a9msf08LB1is6JRv_4qop3R_U3uA/LmPEVhNzTmGzseVjuqxH8_0heQdl-hJMvHnWPzD1xM0",
+        "type": "image/png"
+      }
+    ]
+  },
+  {
+    "Order": 50,
+    "tierOne": "Do you ever feel like this?",
+    "tierTwo": "Are you at a loss for words?",
+    "tierThree": "They say it helps to say the difficult things in a foreign language. ",
+    "tierFour": "Then it doesn't feel as true, I guess.",
+    "media": []
+  },
+  {
+    "Order": 51,
+    "tierOne": "Vilnius,",
+    "tierTwo": "maždaug 113 kilometrų į šiaurės rytus,",
+    "tierThree": "gal juokingai paaugliškas, o gal ir nejuokingai, kai paaiškėja, kad niekada taip ir nesuaugama.",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 52,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu su naujais darbais, ",
+    "tierThree": "arba užmojais padėti išreikšti tai, ką kartais padaryti žodžiais sunku,",
+    "tierFour": "---",
+    "media": []
+  },
+  {
+    "Order": 53,
+    "tierOne": "Vilnius,",
+    "tierTwo": "į kurį ateinu su naujais darbais, ",
+    "tierThree": "kaip tarkim meno projektų komunikacijoje.",
+    "tierFour": "Joje ir iš siekio pakviesti žiūrovą, ir iš noro dalintis interpretacijomis, pasiūlyti stovėjimo, požiūrio kampą, gimė tekstai Tado Juškevičiaus fotografijos parodai:",
+    "media": [
+      {
+        "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797012000000/YzugC3eQIsImPlD6L_AESQ/5wxceglQKVnQuDCiHTNYEgdeOz5kBi2XBquZliVr_68Fv399S7vGRv8L6QYXwqDHNtd3Qx48yYFfvuWaHfja9TC_DU5cCsfi-H3q6Sz20067-aqFali26TZS5B7iMHBQ4xHvF-R77IRLAEXimNe6rP1SFu8-6IKnsWFHMX_7VCA/r3I6ahT8Y8KNL0diUtCfCpatNKTq8QelhZxVnu7i29I",
+        "type": "image/jpeg"
+      }
+    ]
+  }
+]
