@@ -3,7 +3,7 @@ console.log('Hello Airtable-Fetch')
 let Airtable = require('airtable');
 Airtable.configure({
   endpointUrl: 'https://api.airtable.com',
-  apiKey: 'patP9jOWRFht1T02U.0a30555a995176d6f048588060ef1cbc9c0c13a33fd0ad1e70d425a5805ce27d' // Ensure to keep this secure in production
+  apiKey: 'patT91SOu4FvoNYbi.0125af1c094085461349049906481b37dd670b39a82f8aab1a5d9748f6f97025' // Ensure to keep this secure in production
 });
 let base = Airtable.base('appycH5K1scd6JsOZ');
 
